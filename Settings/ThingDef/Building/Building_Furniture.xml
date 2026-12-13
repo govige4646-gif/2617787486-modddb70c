@@ -1,0 +1,42 @@
+<ThingDefs><List>
+
+<ThingDef Type="Building" Name="Bedsp1" Parent="Bed">
+	<TexPath>res\Sprs\buildingnew\building_1Rbed</TexPath>
+	<TexScale>1</TexScale>
+	<ThingName>修炼床</ThingName>
+		<Frags>	
+			<li Frag="Sleep" />
+		</Frags>	
+
+	<Desc>可以迅速恢复疲劳的床，内建聚灵阵，也可在上面修炼。</Desc>
+	<Rate>15</Rate>
+	<Tags>
+		<Tag Name="Sleep" Level="1"/>
+		<Tag Name="Practice" Level="1"/>
+	</Tags>	
+	
+	<Building>
+		<BasePracticeEffectiveness>150</BasePracticeEffectiveness>
+		<PracticeEffectiveness>900</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>25</WorkToMake>
+			<Quality>100</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<!-- <Stuff name = "Cloth"/>				 -->
+			</StuffCategories>
+			<CostStuffCount>8</CostStuffCount>
+		</BeMade>				
+	</Building>
+	<Ling>
+			<AddionLing>6000</AddionLing>
+			<AddionRadius>2</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			<LingSource>6000</LingSource>
+			
+		</Ling>
+	</ThingDef>	
+	</List></ThingDefs>
